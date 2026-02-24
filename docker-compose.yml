@@ -1,0 +1,7 @@
+services:
+  ter080:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./:/app
